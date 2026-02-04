@@ -1,0 +1,24 @@
+api_version = "2026-01"
+
+[[extensions]]
+name = "thankyou-page-extention"
+handle = "thankyou-page-extention"
+type = "ui_extension"
+uid = "73e19cfb-b54f-dde2-1bb0-92829bdae24f26d87fe5"
+
+
+[[extensions.targeting]]
+module = "./src/Checkout.jsx"
+target = "purchase.thank-you.cart-line-item.render-after"
+
+[extensions.capabilities]
+
+api_access = true
+
+[[extensions.metafields]]
+namespace = "custom"
+key = "thankyou_link_text"
+
+[[extensions.metafields]]
+namespace = "custom"
+key = "thankyou_link_url"
